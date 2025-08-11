@@ -1,0 +1,93 @@
+/* Global styles */
+body {
+  @apply bg-gray-100 font-sans text-gray-800;
+}
+
+/* Container for centering content */
+.container {
+  @apply max-w-4xl mx-auto p-6;
+}
+
+/* Headings */
+h2 {
+  @apply text-3xl font-bold text-gray-800 mb-6;
+}
+
+h3 {
+  @apply text-xl font-semibold text-gray-700 mt-8 mb-4;
+}
+
+/* Forms */
+form {
+  @apply bg-white p-6 rounded-lg shadow-md space-y-4;
+}
+
+input, textarea, select {
+  @apply w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+textarea {
+  @apply min-h-[100px];
+}
+
+button[type="submit"], button {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-200;
+}
+
+/* Links */
+a {
+  @apply text-blue-600 hover:underline;
+}
+
+/* Dashboard layout */
+.dashboard {
+  @apply container;
+}
+
+.dashboard .welcome {
+  @apply text-lg font-medium text-gray-600 mb-4;
+}
+
+.dashboard .logout-btn {
+  @apply bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600;
+}
+
+/* Contact list */
+.contact-list {
+  @apply space-y-4;
+}
+
+.contact-list li {
+  @apply bg-white p-4 rounded-lg shadow-sm flex justify-between items-center;
+}
+
+.contact-list button {
+  @apply ml-2 px-3 py-1 text-sm;
+}
+
+.contact-list .edit-btn {
+  @apply bg-green-500 hover:bg-green-600;
+}
+
+.contact-list .delete-btn {
+  @apply bg-red-500 hover:bg-red-600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .container {
+    @apply p-4;
+  }
+
+  h2 {
+    @apply text-2xl;
+  }
+
+  .contact-list li {
+    @apply flex-col items-start space-y-2;
+  }
+
+  .contact-list button {
+    @apply w-full;
+  }
+}
